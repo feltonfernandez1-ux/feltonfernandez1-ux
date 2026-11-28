@@ -1,6 +1,6 @@
 # 👋 Hello, World! 
 
-###I'm Felton, a Aspiring Software Developer | Computer Eng Student | Tech Enthusiast ; based in Mozambique 
+I'm Felton, a Aspiring Software Developer | Computer Eng Student | Tech Enthusiast ; based in Mozambique 
 
 Welcome to my GitHub! 
 
