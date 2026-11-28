@@ -1,19 +1,19 @@
 # 👋 Hello, World! 
 
-### 💻 Aspiring Software Developer | Computer Eng Student | Tech Enthusiast
+###I'm Felton, a Aspiring Software Developer | Computer Eng Student | Tech Enthusiast ; based in Mozambique 
 
 Welcome to my GitHub! 
 
 I'm currently building my knowledge in software development, exploring different technologies and turning what I learn into practical projects.
 
-### 🚀 About Me
+### About Me
 
-- 🎓 Student with a growing interest in Computer Science and Technology.
-- 💻 Learning and experimenting with Java and Web Development.
-- 🌐 Exploring how to build interactive and functional websites.
-- 🧠 Strengthening my foundations in programming, mathematics and computer architecture.
+-  Student with a growing interest in Computer Science and Technology.
+-  Learning and experimenting with Java and Web Development.
+-  Exploring how to build interactive and functional websites.
+-  Strengthening my foundations in programming, mathematics and computer architecture.
 
-### 🛠️ Tech Stack & Tools
+###  Tech Stack & Tools
 
 **Programming Languages**
 
@@ -31,7 +31,7 @@ I'm currently building my knowledge in software development, exploring different
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-### 📚 Currently Learning
+### Currently Learning
 
 - Object-Oriented Programming with Java.
 - HTML, CSS and JavaScript.
