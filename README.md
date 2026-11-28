@@ -1,4 +1,4 @@
-# 👋 Hello, World! I'm a Developer in Progress.
+# 👋 Hello, World! 
 
 ### 💻 Aspiring Software Developer | Computer Eng Student | Tech Enthusiast
 
